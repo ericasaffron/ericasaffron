@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(max-width: 767px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="こんにちは! I'm Erica. UX designer / researcher. A notebook page with washi tape and seasonal doodles."></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="はじめまして I'm Erica. UX designer / researcher. A notebook page with washi tape and seasonal doodles."></picture>
 </p>
 
 <p align="center">
