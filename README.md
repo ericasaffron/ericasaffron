@@ -20,7 +20,7 @@ I'm a UX designer and researcher in Brighton. I love turning everyday interactio
 - 🌏 Fluent in English and Japanese
 - ✨ Now freelancing, and open to opportunities in the UK, Japan or remote
 
-<p align="center"><picture><img src="assets/currently.svg" width="210" alt="A sticky note that says: currently learning data analytics, reading Sherlock Holmes"></picture></p>
+<p align="center"><picture><img src="assets/currently.svg" width="170" alt="A sticky note that says: currently learning data analytics, reading Sherlock Holmes"></picture></p>
 
 <picture><img src="assets/divider.svg" width="100%" alt=""></picture>
 
