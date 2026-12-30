@@ -73,11 +73,11 @@ I'm a UX designer and researcher in Brighton. I love turning everyday interactio
   <picture><img src="https://img.shields.io/badge/CSS-fffaf2?style=flat-square&logo=css&logoColor=663399" alt="CSS"></picture>
   <picture><img src="https://img.shields.io/badge/JavaScript-fffaf2?style=flat-square&logo=javascript&logoColor=c9a100" alt="JavaScript"></picture>
   <picture><img src="https://img.shields.io/badge/Python-fffaf2?style=flat-square&logo=python&logoColor=3776ab" alt="Python"></picture>
-  <picture><img src="https://img.shields.io/badge/Linux-fffaf2?style=flat-square&logo=linux&logoColor=333333" alt="Linux"></picture>
   <br>
   <sub>dev &amp; hosting</sub><br>
   <picture><img src="assets/spacer.svg" width="1" height="30" alt=""></picture><picture><img src="https://img.shields.io/badge/Git-fffaf2?style=flat-square&logo=git&logoColor=f05032" alt="Git"></picture>
   <picture><img src="https://img.shields.io/badge/GitHub-fffaf2?style=flat-square&logo=github&logoColor=181717" alt="GitHub"></picture>
+  <picture><img src="https://img.shields.io/badge/Linux-fffaf2?style=flat-square&logo=linux&logoColor=333333" alt="Linux"></picture>
   <picture><img src="https://img.shields.io/badge/Google%20Cloud%20Platform-fffaf2?style=flat-square&logo=googlecloud&logoColor=4285f4" alt="Google Cloud Platform"></picture>
   <picture><img src="https://img.shields.io/badge/Vercel-fffaf2?style=flat-square&logo=vercel&logoColor=000000" alt="Vercel"></picture>
   <picture><img src="https://img.shields.io/badge/Framer-fffaf2?style=flat-square&logo=framer&logoColor=0055ff" alt="Framer"></picture>
