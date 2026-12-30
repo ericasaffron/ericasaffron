@@ -27,6 +27,7 @@ jobs:
           esac
           echo "Season: $season"
           cp "assets/seasons/banner-$season.svg" assets/banner.svg
+          cp "assets/seasons/banner-$season-mobile.svg" assets/banner-mobile.svg
 
       - name: Commit if it changed
         run: |

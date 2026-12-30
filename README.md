@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><img src="assets/banner.svg" width="100%" alt="こんにちは! I'm Erica. UX designer / researcher. A notebook page with washi tape and drifting sakura petals."></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="こんにちは! I'm Erica. UX designer / researcher. A notebook page with washi tape and seasonal doodles."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ I'm a UX designer and researcher in Brighton. I love turning everyday interactio
 <p align="center">
   <a href="https://livelystudio.com/games/pusheens-place/"><img src="assets/game-pusheen.svg" width="150" alt="Pusheen's Place"></a>
   <a href="https://www.playfifaheroes.com/"><img src="assets/game-fifa.svg" width="150" alt="FIFA Heroes"></a>
-  <a href="https://ericasaffron.com/warped-kart-racers.html"><img src="assets/game-warped.svg" width="150" alt="Warped Kart Racers"></a>
+  <a href="https://livelystudio.com/games/wpk23193/"><img src="assets/game-warped.svg" width="150" alt="Warped Kart Racers"></a>
   <a href="https://electricsquare.com/games/need-for-speed-unbound/"><img src="assets/game-nfs.svg" width="150" alt="Need for Speed Unbound"></a>
 </p>
 
