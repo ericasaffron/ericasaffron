@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://ericasaffron.com/"><img src="https://img.shields.io/badge/portfolio-ericasaffron.com-f4a7b6?style=flat-square&labelColor=fffaf2" alt="Portfolio: ericasaffron.com"></a>
-  <a href="https://medium.com/@ericasaffron"><img src="https://img.shields.io/badge/blog-medium-bfe3d0?style=flat-square&labelColor=fffaf2&logo=medium&logoColor=5b4636" alt="Blog on Medium"></a>
-  <a href="https://www.artstation.com/ericasaffron"><img src="https://img.shields.io/badge/art-artstation-c9d7f2?style=flat-square&labelColor=fffaf2&logo=artstation&logoColor=13aff0" alt="Art on ArtStation"></a>
-  <a href="https://www.linkedin.com/in/erica-saffron/"><img src="https://img.shields.io/badge/work-linkedin-a9cbe8?style=flat-square&labelColor=fffaf2" alt="LinkedIn"></a>
+  <a href="https://medium.com/@ericasaffron"><img src="assets/badge-medium.svg" alt="Blog on Medium"></a>
+  <a href="https://www.artstation.com/ericasaffron"><img src="assets/badge-artstation.svg" alt="Art on ArtStation"></a>
+  <a href="https://www.linkedin.com/in/erica-saffron/"><img src="assets/badge-linkedin.svg" alt="LinkedIn"></a>
   <picture><img src="https://img.shields.io/badge/based_in-Brighton_🌊-fbd98a?style=flat-square&labelColor=fffaf2" alt="Based in Brighton"></picture>
   <picture><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-OK-f7c6d0?style=flat-square&labelColor=fffaf2" alt="日本語 OK: I speak Japanese"></picture>
 </p>
@@ -84,4 +84,4 @@ I'm a UX designer and researcher in Brighton. I love turning everyday interactio
   <picture><img src="https://img.shields.io/badge/open%20source-%E2%99%A1-f7c6d0?style=flat-square&logo=opensourceinitiative&logoColor=3da639&labelColor=fffaf2" alt="I love open source software"></picture>
 </p>
 
-<p align="center">thanks for stopping by ✿ また来てね！<br><a href="CREDITS.md">credits</a> · <a href="LICENSE">MIT licence</a></p>
+<p align="center">thanks for stopping by ✿ また来てね！<br><picture><img src="assets/spacer.svg" width="1" height="34" alt=""></picture><picture><img src="https://hits.sh/github.com/ericasaffron.svg?style=flat&label=%E2%9C%BF%20you%20are%20visitor%20no.&color=fff0b3&labelColor=e3d9f5" alt="visitor counter"></picture><br><a href="CREDITS.md">credits</a> · <a href="LICENSE">MIT licence</a></p>

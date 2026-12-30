@@ -10,9 +10,9 @@
     <path d="M40 57.5 L72 56.8 L104 57.6 L136 56.6 L145 57.2 L148 66 L144 75.2 L118 75.8 L86 75 L54 75.9 L38 74.6 L41 66 Z" fill="#ffd6e2" opacity=".85"/>
     <g font-family="'Inter','Klee One','Hiragino Maru Gothic ProN','Yu Gothic UI',sans-serif">
       <text x="44" y="70" font-size="24" fill="#5b4636">currently...</text>
-      <text x="44" y="104" font-size="13" fill="#c76f86">learning</text>
+      <text x="44" y="104" font-size="15" fill="#c76f86">learning</text>
     <text x="44" y="126" font-size="17" fill="#5b4636">data analytics</text>
-    <g opacity=".6"><path d="M164 124 h22 M167 124 v-7 M174 124 v-13 M181 124 v-10" stroke="#8fb8d8" stroke-width="3" stroke-linecap="round" fill="none"/></g><text x="44" y="156" font-size="13" fill="#c76f86">reading</text>
+    <g opacity=".6"><path d="M164 124 h22 M167 124 v-7 M174 124 v-13 M181 124 v-10" stroke="#8fb8d8" stroke-width="3" stroke-linecap="round" fill="none"/></g><text x="44" y="156" font-size="15" fill="#c76f86">reading</text>
     <text x="44" y="178" font-size="17" fill="#5b4636">Sherlock Holmes</text>
     <g opacity=".6"><circle cx="196" cy="166" r="6.5" stroke="#e98aa0" stroke-width="2.2" fill="none"/><path d="M200.8 170.8 L208 178" stroke="#e98aa0" stroke-width="2.6" stroke-linecap="round"/></g>
     </g>
