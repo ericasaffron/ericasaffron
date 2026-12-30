@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="Washi tape divider">
+  <defs><pattern id="tp" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#bfe3d0"/><rect width="4" height="10" fill="#e3f4ea"/></pattern></defs>
+  <path d="M18 9 L882 12 L880 33 L20 30 Z" fill="url(#tp)" opacity=".9"/>
+</svg>
