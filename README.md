@@ -13,6 +13,8 @@
 
 ### ✎ about me · 自己紹介
 
+<picture><source media="(max-width: 767px)" srcset="assets/blank-tall.svg"><img align="right" src="assets/currently.svg" height="163" alt="A sticky note that says: currently learning data analytics, reading Sherlock Holmes"></picture>
+
 I'm a UX designer and researcher in Brighton. I love turning everyday interactions into smooth, frustration-free experiences, and making products that are genuinely enjoyable to use.
 
 - 🎮 I've designed UI and UX for games at **Lively Studio** and **Electric Square** and worked on games user research at **Player Research**
@@ -20,7 +22,7 @@ I'm a UX designer and researcher in Brighton. I love turning everyday interactio
 - 🌏 Fluent in English and Japanese
 - ✨ Now freelancing, and open to opportunities in the UK, Japan or remote
 
-<p align="center"><picture><img src="assets/currently.svg" width="170" alt="A sticky note that says: currently learning data analytics, reading Sherlock Holmes"></picture></p>
+<p align="center"><picture><source media="(min-width: 768px)" srcset="assets/blank.svg"><img src="assets/currently.svg" width="170" alt="A sticky note that says: currently learning data analytics, reading Sherlock Holmes"></picture></p>
 
 <picture><img src="assets/divider.svg" width="100%" alt=""></picture>
 
