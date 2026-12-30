@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://ericasaffron.com/"><img src="https://img.shields.io/badge/portfolio-ericasaffron.com-f4a7b6?style=flat-square&labelColor=fffaf2" alt="Portfolio: ericasaffron.com"></a>
-  <a href="https://medium.com/@ericasaffron"><img src="assets/badge-medium.svg" alt="Blog on Medium"></a>
-  <a href="https://www.artstation.com/ericasaffron"><img src="assets/badge-artstation.svg" alt="Art on ArtStation"></a>
   <a href="https://www.linkedin.com/in/erica-saffron/"><img src="assets/badge-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://www.artstation.com/ericasaffron"><img src="assets/badge-artstation.svg" alt="Art on ArtStation"></a>
+  <a href="https://medium.com/@ericasaffron"><img src="assets/badge-medium.svg" alt="Blog on Medium"></a>
   <picture><img src="https://img.shields.io/badge/based_in-Brighton_🌊-fbd98a?style=flat-square&labelColor=fffaf2" alt="Based in Brighton"></picture>
   <picture><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-OK-f7c6d0?style=flat-square&labelColor=fffaf2" alt="日本語 OK: I speak Japanese"></picture>
 </p>
