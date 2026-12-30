@@ -84,4 +84,4 @@ I'm a UX designer and researcher in Brighton. I love turning everyday interactio
   <picture><img src="https://img.shields.io/badge/open%20source-%E2%99%A1-f7c6d0?style=flat-square&logo=opensourceinitiative&logoColor=3da639&labelColor=fffaf2" alt="I love open source software"></picture>
 </p>
 
-<p align="center">thanks for stopping by ✿ ではまた！<br><a href="CREDITS.md">credits</a> · <a href="LICENSE">MIT licence</a></p>
+<p align="center">thanks for stopping by ✿ また来てね！<br><a href="CREDITS.md">credits</a> · <a href="LICENSE">MIT licence</a></p>
